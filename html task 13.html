@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conditional and Looping Demo</title>
+</head>
+<body>
+
+    <h2>JavaScript Conditional & Looping Example</h2>
+
+    <label>Enter a number:</label>
+    <input type="number" id="num">
+    <button onclick="runProgram()">Run</button>
+
+    <h3>Output:</h3>
+    <p id="result"></p>
+
+    <script>
+        function runProgram() {
+            let n = document.getElementById("num").value;
+            let output = "";
+
+            // Conditional Statement (if-else)
+            if (n % 2 == 0) {
+                output += "The number is EVEN <br>";
+            } else {
+                output += "The number is ODD <br>";
+            }
+
+            // For Loop
+            output += "<br>Numbers from 1 to " + n + ":<br>";
+            for (let i = 1; i <= n; i++) {
+                output += i + " ";
+            }
+
+            // While Loop
+            output += "<br><br>Numbers in reverse:<br>";
+            let j = n;
+            while (j >= 1) {
+                output += j + " ";
+                j--;
+            }
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+
+</body>
+</html>
